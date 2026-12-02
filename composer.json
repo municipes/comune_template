@@ -37,7 +37,7 @@
         "drupal/auto_entitylabel": "^3.0",
         "drupal/backup_migrate": "^5.0",
         "drupal/better_exposed_filters": "^7.1",
-        "drupal/bootstrap_italia": "2.7.2",
+        "drupal/bootstrap_italia": "^2.17.7",
         "drupal/cer": "^5.0@beta",
         "drupal/color_field": "^3.0",
         "drupal/components": "^3.0@beta",
@@ -61,7 +61,7 @@
         "drupal/geocoder": "^4.9",
         "drupal/geofield": "^1.53",
         "drupal/imce": "^3.0",
-        "drupal/inline_entity_form": "^1.0@RC",
+        "drupal/inline_entity_form": "^3.0",
         "drupal/leaflet": "^10.0",
         "drupal/linkit": "^7.0",
         "drupal/media_video_micromodal": "^1.1",
@@ -92,7 +92,7 @@
         "drupal/ui_patterns_settings": "^2.0",
         "drupal/viewsreference": "^2.0@beta",
         "drupal/webform": "^6.2@beta",
-        "drush/drush": "^11.6",
+        "drush/drush": "^13",
         "geocoder-php/nominatim-provider": "^5.7",
         "monolog/monolog": "^2.3.5",
         "municipes/privatum_documentum": "^2.0@alpha",
@@ -111,14 +111,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "extra": {
-        "patches": {
-            "drupal/filelog": {
-                "Drupal 11 compatibility (drupal.org issue #3430586)": "patches/filelog-drupal11.patch"
-            },
-            "drupal/bootstrap_italia": {
-                "Drupal 10.4 compatibility": "https://patches.cmsdrupal.eu/bi107_drupal10-4.patch"
-            }
-        },
+        "patches": {},
         "drupal-scaffold": {
             "locations": {
                 "web-root": "web/"
